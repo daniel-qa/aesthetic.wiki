@@ -1,5 +1,1 @@
-2. Swiss Style（瑞士平面設計）
-
-
-
-12. Editorial Design（編輯式設計）
+* [**Swiss Style（瑞士平面設計）和 Editorial Design（編輯式設計）的差異](https://github.com/daniel-qa/aesthetic/wiki/Swiss-Style-And-Editorial-Design-Different)
